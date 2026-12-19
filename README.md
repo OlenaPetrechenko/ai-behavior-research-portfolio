@@ -1,108 +1,65 @@
 # AI Behavior Research Portfolio
 
-Welcome!
+**Olena Petrechenko — Senior Product Designer | AI Conversation Design & Evaluation**
 
-My name is Olena, and this repository documents my journey into AI Evaluation and AI Behavior Research.
+Independent research and design case studies on how AI assistants understand user intent, handle incomplete context, communicate uncertainty, and support real-world decisions.
 
-My goal is to learn how to evaluate Large Language Models (LLMs), analyze conversational behavior, identify recurring issues, and propose improvements based on evidence.
+Drawing on 10+ years of product design experience, including enterprise SaaS, IoT diagnostics and AI-assisted interfaces, I evaluate observable model behavior from a human-centered product perspective.
 
-## Areas of Focus
+[LinkedIn](https://www.linkedin.com/in/elena-petrechenko/) · [Product design portfolio](https://behance.net/elena_petrechenko)
 
-- AI Conversation Evaluation
-- LLM Comparison
-- User Intent Analysis
-- Root Cause Analysis
-- AI Quality Assessment
-- Conversational UX
-- Product Thinking
+## Featured work
 
-## Portfolio Projects
+### [AI Decision-Support Conversation](Designing-an-AI-Decision-Support-Conversation.md)
+**Conversation Design · Human-AI Interaction · Design case study**
 
-### Project 01 — Comparative Evaluation of LLMs on Travel Planning Tasks
-**Status:** 🟡 In Progress
+An adaptive conversation concept for a difficult personal decision. It explores when an assistant should clarify, calculate, suggest a reversible next step or pause to reduce cognitive overload, while preserving user agency.
 
-Compare how ChatGPT, Claude, and Gemini solve identical travel-planning tasks.
+### [LLM Behavior When User Context Is Incomplete](Project-05-incomplete-context/README.md)
+**AI Behavior Evaluation · Research in progress**
 
-Focus areas:
+A two-round study of incomplete context and subsequent evidence updates. The central hypothesis distinguishes uncertainty recognition from uncertainty-sensitive behavior. The research framework and initial ChatGPT analysis are documented; comparative analysis remains in progress.
 
-- User Intent Understanding
-- Clarification Strategy
-- Time to First Value
-- Requirement Handling
-- Context Management
-- Task Completion
+### [Reasoning Strategies During Product Discovery](Project-04-reasoning-strategies/README.md)
+**LLM Evaluation · Product Thinking · Initial comparison documented**
 
----
----
+A comparative evaluation of ChatGPT, Claude and Gemini on a simulated SaaS onboarding problem, focusing on diagnostic questions, evidence discipline, hypothesis prioritization and investigation planning. A revised-prompt experiment is proposed for further testing.
 
-## About This Repository
+## All projects
 
-This repository contains my practical work in AI Evaluation and AI Behavior Research.
+| Project | Focus | Status |
+| --- | --- | --- |
+| [01 · Flight Search](Project-01-flight-search/README.md) | Intent, clarification, first useful response, task progression | Initial evaluation documented |
+| [02 · Car Rental](Project-02-car-rental/README.md) | Missing location, budget constraints, useful recommendations | Comparative analysis documented |
+| [03 · Travel Planning](Project-03-travel-planning/README.md) | Personalized recommendations, budget realism, fact-checking | Comparative analysis documented |
+| [04 · Product Discovery](Project-04-reasoning-strategies/README.md) | Evidence discipline, competing hypotheses, investigation design | Initial comparison documented |
+| [05 · Incomplete User Context](Project-05-incomplete-context/README.md) | Uncertainty, context verification, diagnostic reframing | In progress |
+| [AI Decision-Support Conversation](Designing-an-AI-Decision-Support-Conversation.md) | Adaptive dialogue, cognitive load, user agency | Design case study |
 
-The projects focus on how Large Language Models understand user intent, ask clarification questions, preserve user requirements, communicate uncertainty, and help users complete real-world tasks.
+## Evaluation approach
 
-Each project includes:
+- Define a scenario, research question and evaluation criteria.
+- Compare observable responses to equivalent prompts, documenting the testing conditions where available.
+- Examine intent understanding, constraint handling, clarification, assumptions, uncertainty and task progression.
+- Use qualitative analysis, scorecards and, where documented, selected fact verification.
+- Translate observations into interaction design recommendations and questions for further investigation.
 
-- research context and objectives;
-- evaluation criteria;
-- comparison of LLM responses;
-- behavioral analysis;
-- recommendations;
-- personal reflection.
+These are independent exploratory evaluations, not controlled large-scale benchmarks. Findings and scores describe the sampled responses and should not be interpreted as general rankings of model capability. Evidence and methodological detail vary across projects. The conversation design case is a design concept, not a deployed or validated AI system.
 
-The purpose of this portfolio is to demonstrate my ability to evaluate AI behavior from a user experience and product perspective.
+## Supporting materials
 
----
+**Travel Planning (Project 03):** [Original prompt](Project-03-travel-planning/travel-planning-prompt.md) · [ChatGPT response](Project-03-travel-planning/chatgpt-response.md) · [Claude response](Project-03-travel-planning/claude-response.md) · [Gemini response](Project-03-travel-planning/gemini-response.md)
 
-## Project 01 — Comparative Evaluation of LLMs on Travel Planning Tasks
+**Conversation Design:** [Conversation flow diagram](conversation-flow.png)
 
-This project compares how ChatGPT, Claude, and Gemini respond to identical travel-planning requests.
+**Early travel research:** [Recommendations](Recommendations.md) · [Reflection](Reflection.md)
 
-The evaluation includes two investigations:
+## Areas of focus
 
-- Flight Search
-- Car Rental
+AI Conversation Evaluation · Human-AI Interaction · LLM Behavior Analysis · Prompt Design & Evaluation · Context and Clarification Strategies · Conversational UX · Product Discovery
 
-The analysis focuses on user intent understanding, clarification strategy, time to first value, requirement handling, transparency, and task completion.
+## Contact
 
-### Project Files
+Open to remote full-time and contract opportunities in AI evaluation, conversation design, human-AI interaction and AI product design. Based in Greece.
 
-- `investigation-01-flight-search`
-- `investigation-02-car-rental`
-- `Recommendations`
-- `Reflection`
-
----
-
-## Skills Demonstrated
-
-- AI Conversation Evaluation
-- LLM Response Comparison
-- User Intent Analysis
-- Clarification Strategy Evaluation
-- Requirement Handling Analysis
-- Task Completion Evaluation
-- AI Behavior Analysis
-- Root Cause Analysis
-- Conversational UX
-- Product Thinking
-- Research Documentation
-- Recommendation Development
-
----
-
-## Tools Used
-
-- ChatGPT
-- Claude
-- Gemini
-- GitHub
-- Markdown
-
----
-
-## Project Status
-
-Project 01 — Completed
-
-More research projects will be added over time.
+[Connect on LinkedIn](https://www.linkedin.com/in/elena-petrechenko/)
