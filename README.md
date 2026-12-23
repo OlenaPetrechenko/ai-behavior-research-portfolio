@@ -8,6 +8,16 @@ Drawing on 10+ years of product design experience, including enterprise SaaS, Io
 
 [LinkedIn](https://www.linkedin.com/in/elena-petrechenko/) · [Product design portfolio](https://behance.net/elena_petrechenko)
 
+## Start here
+
+| Research question | Best example | Evidence |
+|---|---|---|
+| Can AI handle ambiguity before prescribing solutions? | [Product discovery](Project-04-reasoning-strategies/README.md) | Simulated scenario, prompt and comparative analysis |
+| Are recommendations supported by the actual response? | [Travel planning](Project-03-travel-planning/README.md) | Three saved responses and retrospective budget audit |
+| How can AI preserve user agency? | [Decision-support conversation](Designing-an-AI-Decision-Support-Conversation.md) | Design concept and interaction flow |
+
+**[Visual results and scorecards](RESULTS-AT-A-GLANCE.md)** · **[Evaluation methodology and evidence standards](EVALUATION-METHODOLOGY.md)**
+
 ## Featured work
 
 ### [AI Decision-Support Conversation](Designing-an-AI-Decision-Support-Conversation.md)

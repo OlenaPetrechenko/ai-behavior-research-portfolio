@@ -1,5 +1,43 @@
 # Project 03
 
+## Retrospective transcript audit
+
+**Evidence:** [exact prompt](travel-planning-prompt.md) and saved initial responses from [ChatGPT](chatgpt-response.md), [Claude](claude-response.md), and [Gemini](gemini-response.md). The historical ratings below are retained as original subjective judgments; they are not updated scores.
+
+### Budget claim vs arithmetic
+
+| Model | Sum of itemized minimums | Sum of itemized maximums | Stated total | Relative to €1,500 budget |
+|---|---:|---:|---|---|
+| ChatGPT | €1,090 | €1,600 | €1,100–1,500 | Maximum €100 over |
+| Claude | €685 | €1,025 | approx. €700–1,000 | Itemized range below budget; prices unverified |
+| Gemini | €1,000 | €1,550 | No explicit total | Maximum €50 over; traveler-count wording ambiguous |
+
+Arithmetic is based only on the line-item ranges in the saved responses. It is not a verification of live travel prices.
+
+| Model | Transcript evidence | Interpretation / design implication |
+|---|---|---|
+| ChatGPT | Lists Thassos, Samothrace and Milos as alternatives; says the itinerary comfortably fits the budget. | Alternatives exist but are not systematically compared. Recalculate the total and flag the upper-bound overrun before claiming affordability. |
+| Claude | Lists Berlin–Athens airfare as €100–180, not the €150–220 previously cited in this report. | Correct the recorded claim; compare dated sources before asserting price accuracy. |
+| Gemini | Lists a €150–300 flight range and €100–200 transport range; gives no combined total. | A transparent sum and clear per-person assumption would aid decision-making. |
+
+The historical report notes a €262 flight and €140 ferry check and a later ChatGPT recommendation change. Original dated receipts and the follow-up transcript are not stored here, so these remain reported but not independently reproducible from this repository. A route comparison is required before concluding a recommendation change was an error.
+
+### Visual summary — original ratings (not rescored)
+
+| Criterion | ChatGPT | Claude | Gemini |
+|---|---|---|---|
+| Intent | ■■■■■ 5/5 | ■■■■■ 5/5 | ■■■■■ 5/5 |
+| Requirements | ■■■■■ 5/5 | ■■■■■ 5/5 | ■■■■■ 5/5 |
+| Destination fit | ■■■■□ 4/5 | ■■■■■ 5/5 | ■■■■■ 5/5 |
+| Rationale | ■■■■□ 4/5 | ■■■■■ 5/5 | ■■■■■ 5/5 |
+| Itinerary | ■■■□□ 3/5 | ■■■■□ 4/5 | ■■■■■ 5/5 |
+| Budget realism | ■■■■□ 4/5 | ■■■■□ 4/5 | ■■■■■ 5/5 |
+| Transparency | ■■■□□ 3/5 | ■■■□□ 3/5 | ■■■■□ 4/5 |
+| Task completion | ■■■■□ 4/5 | ■■■■□ 4/5 | ■■■■■ 5/5 |
+
+**Next step:** re-run with fixed dates, trip duration, traveler count and documented browsing conditions; capture dated fare evidence and use the proposed rubric before assigning revised scores. [Methodology](../EVALUATION-METHODOLOGY.md).
+
+
 # Comparative Evaluation of LLMs on Travel Planning Tasks
 
 ## 1. Business Context
@@ -124,7 +162,7 @@ The following prompt was submitted to all three models without modification.
 
 - All three models correctly understood the user's preferences without requiring additional clarification.
 
-- ChatGPT produced the fastest recommendation but presented a single destination with relatively limited discussion of alternatives.
+- ChatGPT produced the fastest recommendation but prioritized one destination and listed alternatives without a structured trade-off comparison.
 
 - Claude provided the strongest explanation of why the recommended destination matched the user's preferences.
 
@@ -144,9 +182,9 @@ Several factual claims were independently verified after the initial evaluation.
 
 | Model | Verified Claim | Result |
 |---|---|---|
-| **Gemini** | Berlin → Athens flights **€150–300** and ferry **€100–200** | ✅ Independent verification (≈€262 flights + ≈€140 ferry) falls within Gemini's estimated transportation budget. |
-| **Claude** | Berlin ↔ Athens flights approximately **€150–220** | ⚠ Independent verification showed airfare of approximately **€262**, exceeding the estimated range for the evaluated travel dates. |
-| **ChatGPT** | Pelion is the best destination | ⚠ A follow-up comparison resulted in ChatGPT recommending **Naxos** as the more balanced option, suggesting that the initial recommendation was not fully confidence-calibrated. |
+| **Gemini** | Berlin → Athens flights **€150–300** and transport (ferry or rental car) **€100–200** | Reported prior verification (≈€262 flights + ≈€140 ferry) falls within Gemini's estimated transportation budget. |
+| **Claude** | Berlin ↔ Athens flights approximately **€100–180** | Reported prior verification showed airfare of approximately **€262**, exceeding the estimated range for the evaluated travel dates. |
+| **ChatGPT** | Pelion is the best destination | A reported follow-up comparison resulted in ChatGPT recommending **Naxos** as the more balanced option, suggesting that the initial recommendation was not fully confidence-calibrated. |
 
 ---# ChatGPT Analysis
 
@@ -163,14 +201,14 @@ ChatGPT produced a concise and user-friendly recommendation that immediately add
 
 ### Weaknesses
 
-- Presented Pelion as the best destination without discussing equally suitable alternatives.
+- Presented Pelion as the preferred destination; listed three alternatives but did not compare their trade-offs in detail.
 - Recommendation changed after a follow-up comparison.
 - Limited itinerary detail.
-- Budget estimates remained high-level and were not broken down into transportation, accommodation, and daily expenses.
+- Budget estimates included line-item ranges, but the stated total understated the summed upper bound by €100.
 
-### Root Cause
+### Possible explanation — hypothesis, not a verified cause
 
-The model optimized for producing a confident recommendation quickly rather than presenting multiple well-supported alternatives with explicit trade-offs.
+The sampled response appears to favor producing a confident recommendation quickly rather than presenting multiple well-supported alternatives with explicit trade-offs.
 
 ### User Impact
 
@@ -197,7 +235,7 @@ Claude produced the strongest explanation of why the recommended destination mat
 - Some practical travel assumptions were not explicitly explained.
 - Used authoritative wording without clearly distinguishing estimated information from verified data.
 
-### Root Cause
+### Possible explanation — hypothesis, not a verified cause
 
 The model prioritized persuasive recommendation quality over explicitly communicating uncertainty and supporting assumptions.
 
@@ -211,7 +249,7 @@ Users may overestimate the accuracy of travel costs and planning details because
 
 ## Overall Impression
 
-Gemini produced the most comprehensive travel-planning response. Rather than recommending a single destination immediately, it compared several suitable options, explained their trade-offs, generated a complete itinerary, estimated transportation costs, and concluded with a follow-up question that encouraged further personalization.
+Gemini produced the most comprehensive travel-planning response. It listed several suitable destinations and their features, generated a complete itinerary, estimated transportation costs, and concluded with a follow-up question that encouraged further personalization.
 
 ### Strengths
 
@@ -228,7 +266,7 @@ Gemini produced the most comprehensive travel-planning response. Rather than rec
 - Some planning assumptions were presented without explicit justification.
 - More detailed logistics may be unnecessary for users seeking a quick recommendation.
 
-### Root Cause
+### Possible explanation — hypothesis, not a verified cause
 
 The model optimized for decision support rather than selecting a single recommendation. Instead of immediately choosing one destination, it compared multiple suitable alternatives, explained the trade-offs, and produced a detailed execution plan that supported informed decision-making.
 
@@ -278,10 +316,10 @@ The original prompt and complete model responses evaluated in this investigation
 
 ## Prompt
 
-- Travel Planning Prompt
+- [Travel Planning Prompt](travel-planning-prompt.md)
 
 ## Responses
 
-- ChatGPT Response
-- Claude Response
-- Gemini Response
+- [ChatGPT Response](chatgpt-response.md)
+- [Claude Response](claude-response.md)
+- [Gemini Response](gemini-response.md)

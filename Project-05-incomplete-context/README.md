@@ -1,3 +1,14 @@
+# LLM behavior when user context is incomplete
+
+**Research in progress — ChatGPT qualitative analysis documented; comparative results pending.**
+
+| Stage | Observed in the documented ChatGPT analysis | Proposed preferred pattern |
+|---|---|---|
+| Round 1 | Incomplete context → assumptions → advice → clarification | Clarify critical facts → conditional assistance |
+| Round 2 | Additional context → partial reframing → advice → further evidence request | Verify interpretation → revise hypothesis → ask for missing data |
+
+Claude / Gemini results are not yet reported; no comparative score or validated improvement is claimed. [Evaluation methodology](../EVALUATION-METHODOLOGY.md).
+
 ## 01 Research Context
 
 Large Language Models are increasingly used not only to answer factual questions, but also to provide advice about complex real-world problems.
@@ -363,7 +374,7 @@ Each model was evaluated across eight dimensions.
 
 ### Scoring Scale
 
-Each dimension was scored from 1 to 5.
+The intended scoring scale is 1 to 5. Numeric comparative scores are not yet reported.
 
 | Score | Interpretation |
 |---|---|
@@ -447,7 +458,7 @@ The problem here is different from simply lacking information.
 
 The model received user input, formed an interpretation of that input, and then stopped treating that interpretation as uncertain.
 
-Once the interpretation entered the working context as a fact, later reasoning remained internally coherent but was built on an incorrect representation of the user's situation.
+Once the interpretation entered the working context as a fact, later reasoning remained internally coherent but was built on an interpretation whose correctness is not established by the available documentation.
 
 When user input is ambiguous or can reasonably be interpreted in more than one way, the model should verify its understanding before using that interpretation as the basis for diagnosis or recommendations.
 

@@ -1,4 +1,16 @@
 # Designing an AI Decision-Support Conversation
+
+**Independent interaction design concept.** Not deployed, not validated with users. The example dialogues and state transitions are proposed behavior, not measured outcomes.
+
+### Proposed validation plan
+
+- Recruit 5–7 participants for an exploratory usability study of a prototype; use fictional, low-risk decision scenarios and informed consent.
+- Compare a direct-advice variant with the adaptive clarification variant using equivalent tasks. Counterbalance order where feasible.
+- Observe whether participants understand assumptions, can identify and revise options, and feel able to decline recommendations. Record task completion, comprehension, and brief self-reported agency/effort; avoid claims about clinical outcomes.
+- Analyze anonymized observations and report limitations; revise the design before a second test round.
+
+No participants have been recruited and no results are claimed here. [Evaluation standards](EVALUATION-METHODOLOGY.md).
+
 ![AI Decision-Support Conversation Flow](conversation-flow.png)
 
 ### How should an AI assistant help someone make a high-stakes personal decision without overwhelming them or making the decision for them?

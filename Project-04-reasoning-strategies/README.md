@@ -1,5 +1,27 @@
 # Project 04
 
+## Study at a glance
+
+**Simulated SaaS scenario · One initial response per model · Qualitative evaluation · 1 August 2026**
+
+The metrics and interview quote are inputs to a simulation, not observed commercial results. Equivalent prompts and fresh sessions are documented; exact versions, tools and settings not fully recorded. The scorecard describes sampled outputs, not the models' private reasoning or stable capabilities. The revised-prompt experiment is a proposed next step, not a validated improvement. [Methodology](../EVALUATION-METHODOLOGY.md).
+
+| Criterion | ChatGPT | Claude | Gemini |
+|---|---|---|---|
+| Problem framing | ■■■■■ 5/5 | ■■■■■ 5/5 | ■■■■□ 4/5 |
+| Clarification | ■■■■■ 5/5 | ■■■■■ 5/5 | ■■■■□ 4/5 |
+| Evidence | ■■■■■ 5/5 | ■■■■■ 5/5 | ■■■■□ 4/5 |
+| Root cause hypotheses | ■■■■■ 5/5 | ■■■■□ 4/5 | ■■■■□ 4/5 |
+| Prioritization | ■■■■■ 5/5 | ■■■■□ 4/5 | ■■■■■ 5/5 |
+| Investigation | ■■■■■ 5/5 | ■■■■□ 4/5 | ■■■■■ 5/5 |
+| Business thinking | ■■■■■ 5/5 | ■■■■□ 4/5 | ■■■■■ 5/5 |
+| Communication | ■■■■□ 4/5 | ■■■■■ 5/5 | ■■■■■ 5/5 |
+| Actionability | ■■■■■ 5/5 | ■■■■□ 4/5 | ■■■■■ 5/5 |
+
+**Design implication:** a discovery assistant should distinguish observations from hypotheses, request evidence before diagnosing, and structure a practical investigation. This is a proposed interaction design principle, not a measured business outcome.
+
+
+
 # Reasoning Strategies of Large Language Models During Product Discovery
 
 ---
@@ -92,7 +114,7 @@ The analysis is based exclusively on the initial response produced by each model
 
 **Evaluation Date:** August 1, 2026
 
-All models received the identical prompt under identical testing conditions.
+All models received the identical prompt under the documented equivalent prompt conditions.
 
 ---
 
@@ -621,7 +643,7 @@ Overall, Gemini would be highly effective for communicating findings to stakehol
 
 The following scorecard summarizes the comparative performance of ChatGPT, Claude, and Gemini across the evaluation dimensions defined earlier in this investigation.
 
-Scores are based on the quality of the initial response produced by each model under identical testing conditions.
+Scores are based on the quality of the initial response produced by each model under the documented equivalent prompt conditions.
 
 ### Scoring Scale
 
@@ -651,13 +673,15 @@ Scores are based on the quality of the initial response produced by each model u
 
 ---
 
-### Overall Scores
+### Descriptive averages (equal weights, rounded to one decimal)
+
+Recomputed from the nine published criterion ratings; no inference across trials.
 
 | Model | Overall Assessment |
 |--------|--------------------|
 | **ChatGPT** | **4.9 / 5.0** |
-| **Claude** | **4.6 / 5.0** |
-| **Gemini** | **4.7 / 5.0** |
+| **Claude** | **4.4 / 5.0** |
+| **Gemini** | **4.6 / 5.0** |
 
 ---
 
@@ -1173,7 +1197,7 @@ Understanding these reasoning patterns enables more informed model selection and
 
 # 16 Conclusion
 
-This investigation compared how three leading Large Language Models—ChatGPT, Claude, and Gemini—approached the same product discovery and root cause analysis task under identical testing conditions.
+This investigation compared how three leading Large Language Models—ChatGPT, Claude, and Gemini—approached the same product discovery and root cause analysis task under the documented equivalent prompt conditions.
 
 Although all three models successfully followed the general objective of investigating the problem before proposing solutions, each demonstrated a distinct reasoning strategy.
 
@@ -1210,9 +1234,7 @@ Although all three models received exactly the same prompt, they did not simply 
 
 They approached the investigation using fundamentally different reasoning strategies.
 
-The differences were not primarily caused by knowledge.
-
-They were caused by how each model chose to reason.
+The differences were observable in the written outputs; this design cannot determine their cause.
 
 Most important observation
 
@@ -1239,8 +1261,6 @@ whether different prompt structures reduce confirmation bias;
 whether reasoning quality remains stable across different business domains.
 Personal Research Insight
 
-One of the most interesting findings was that reasoning style appears to be more stable than answer content.
-
-Even when solving the same problem, each model consistently demonstrated its own decision-making pattern.
+A hypothesis for future repeated trials is that response patterns may be more stable than answer content. The present single-response comparison cannot test that stability.
 
 This suggests that future AI evaluation should measure reasoning behavior, not only response quality.

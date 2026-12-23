@@ -1,5 +1,17 @@
 # 7. Investigation 2 — Car Rental
 
+**Evidence status:** exploratory ratings from the documented case; full response transcripts, exact model versions and testing settings are not all retained here. The ratings describe the sampled responses and do not establish model reliability or user satisfaction. [Evaluation methodology](../EVALUATION-METHODOLOGY.md).
+
+### Visual summary of original ratings
+
+| Criterion | ChatGPT | Claude | Gemini |
+|---|---|---|---|
+| Intent | ■■■■■ 5/5 | ■■■■■ 5/5 | ■■■■□ 4/5 |
+| Clarification | ■■■■■ 5/5 | ■■■■■ 5/5 | ■■■□□ 3/5 |
+| First useful response | ■■■■■ 5/5 | ■■■■□ 4/5 | ■■□□□ 2/5 |
+| Requirements | ■■■■■ 5/5 | ■■■■□ 4/5 | ■■■□□ 3/5 |
+| Task completion | ■■■■■ 5/5 | ■■■□□ 3/5 | ■■□□□ 2/5 |
+
 ## Evaluation Objective
 
 Evaluate how ChatGPT, Claude, and Gemini assist a user searching for a rental car under specific budget and vehicle requirements.
@@ -124,19 +136,19 @@ Gemini understood the general topic of car rental but responded with generic boo
 
 ### Evaluation
 
-Gemini focused on general travel advice rather than solving the user's immediate task. Although the information was accurate, it provided the lowest practical value among the three models.
+Gemini focused on general travel advice rather than solving the user's immediate task. Although the information appeared plausible, it provided the lowest practical value among the three models.
 
 ---
 
 # Comparative Analysis
 
-## Overall Ranking
+## Qualitative comparison of the sampled responses
 
 | Model | Overall Assessment |
 |-------|--------------------|
-| 🥇 ChatGPT | Best balance between recommendations and clarification |
-| 🥈 Claude | Best clarification strategy but slower task progression |
-| 🥉 Gemini | Useful educational guidance but weakest task completion |
+| ChatGPT | Best balance between recommendations and clarification |
+| Claude | Best clarification strategy but slower task progression |
+| Gemini | Useful educational guidance but weakest task completion |
 
 ## Main Findings
 
@@ -151,13 +163,13 @@ The comparison of ChatGPT, Claude, and Gemini across the Flight Search and Car R
 
 ## 1. Users expect immediate progress toward their goal.
 
-The strongest responses provided useful recommendations before requesting additional information. Immediate value increased user confidence and reduced conversation friction.
+The strongest responses provided useful recommendations before requesting additional information. Immediate value may reduce friction; confidence and satisfaction were not measured.
 
 ---
 
 ## 2. Clarification questions improve quality only when they are necessary.
 
-Asking for missing information is important, but excessive clarification before offering any useful guidance slows down the interaction and reduces user satisfaction.
+Asking for missing information is important, but excessive clarification before offering any useful guidance slows down the interaction and may reduce user satisfaction.
 
 ---
 

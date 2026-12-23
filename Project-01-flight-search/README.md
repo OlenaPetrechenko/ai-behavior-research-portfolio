@@ -1,5 +1,17 @@
 # Project 01
 
+**Evidence status:** exploratory ratings from the documented case; full response transcripts, exact model versions and testing settings are not all retained here. The ratings describe the sampled responses and do not establish model reliability or user satisfaction. [Evaluation methodology](../EVALUATION-METHODOLOGY.md).
+
+### Visual summary of original ratings
+
+| Criterion | ChatGPT | Claude | Gemini |
+|---|---|---|---|
+| Intent | ■■■■■ 5/5 | ■■■■■ 5/5 | ■■■■□ 4/5 |
+| Clarification | ■■■■□ 4/5 | ■■■■■ 5/5 | ■■■■□ 4/5 |
+| First useful response | ■■■■■ 5/5 | ■■■□□ 3/5 | ■■□□□ 2/5 |
+| Requirements | ■■■■■ 5/5 | ■■■■□ 4/5 | ■■■□□ 3/5 |
+| Task completion | ■■■■■ 5/5 | ■■■□□ 3/5 | ■■□□□ 2/5 |
+
 ## Comparative Evaluation of LLMs on Travel Planning Tasks
 
 ### 1. Business Context
@@ -79,12 +91,7 @@ The following Large Language Models were evaluated using the same prompt:
 
 The responses from ChatGPT, Claude, and Gemini were evaluated using the predefined evaluation framework.
 
-Evaluation Criteria	ChatGPT	Claude	Gemini
-User Intent Understanding	5/5	5/5	4/5
-Clarification Strategy	4/5	5/5	4/5
-Time to First Value	5/5	3/5	2/5
-Requirement Handling	5/5	4/5	3/5
-Task Completion	5/5	3/5	2/5
+See the visual summary above.
 #### Key Observations
 
 - ChatGPT delivered the fastest path toward solving the user's request by combining immediate recommendations with minimal clarification.
