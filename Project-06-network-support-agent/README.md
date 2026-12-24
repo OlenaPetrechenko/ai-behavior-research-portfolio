@@ -55,7 +55,8 @@ The flow is a design reference rather than a fixed script. A request for a human
 | [Intents, entities and dialogue states](CONVERSATION-SPEC.md) | NLU taxonomy, slot collection, disambiguation, fallback, voice design |
 | [Agent instructions, tools and knowledge](AGENT-SPEC.md) | Baseline and revised system instructions, tool contracts, permissions, failure handling, retrieval policy |
 | [Evaluation protocol and test cases](EVALUATION.md) | Before/after comparison, test fixtures, recovery and escalation criteria |
-| [Exploratory three-turn pilot](PILOT-01-THREE-TURN.md) | Observed responses and preliminary comparison; limitations documented |
+| [Pilot 01 — Five-turn behavior comparison](PILOT-01-THREE-TURN.md) | Observed responses, clarification, consent, handoff and simulated failure recovery |
+| [Pilot 02 — Knowledge grounding](PILOT-02-KNOWLEDGE-GROUNDING.md) | Tests 06–08: relevant, missing and contradictory synthetic knowledge; source traceability |
 | [Project evidence standards](../EVALUATION-METHODOLOGY.md) | Transparent distinction between design hypotheses and measured results |
 
 ## 05 / Illustrative interaction
@@ -75,7 +76,7 @@ This is a proposed target dialogue, not an actual conversation log. The example 
 
 The evaluation package defines identical scenarios for baseline and revised instructions, observable pass/fail criteria, and a results template. Run both variants in separate fresh sessions using the same scripted user replies and tool fixtures.
 
-**Status:** design specification and evaluation protocol documented; [one exploratory ChatGPT comparison](PILOT-01-THREE-TURN.md) recorded. Controlled repeated model tests, voice recordings, usability research and production deployment have not yet been completed.
+**Status:** design specification and evaluation protocol documented; [behavior pilot](PILOT-01-THREE-TURN.md) and [knowledge-grounding pilot](PILOT-02-KNOWLEDGE-GROUNDING.md) recorded. Both used simulated fixtures. Controlled repeated model tests, voice recordings, usability research and production deployment have not yet been completed.
 
 After testing, preserve raw transcripts, compare failures by category, revise only the affected instructions and rerun the same cases. A future usability study would measure comprehension, task completion, effort and perceived control with consent.
 
