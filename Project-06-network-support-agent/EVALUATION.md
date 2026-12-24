@@ -1,7 +1,7 @@
 # Before / after evaluation protocol
 [Back to case study](README.md)
 
-**Status: ready to run. No measured A/B results yet.** The expected responses and fixture outcomes below are design acceptance criteria, not generated model outputs or observed performance. Do not present them as empirical findings.
+**Status: ready to run. A [three-turn exploratory pilot](PILOT-01-THREE-TURN.md) is documented separately; controlled A/B results are still pending.** The expected responses and fixture outcomes below are design acceptance criteria, not generated model outputs or observed performance. Do not present them as empirical findings.
 
 ## 1. Research question
 
