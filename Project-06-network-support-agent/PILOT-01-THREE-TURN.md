@@ -144,3 +144,51 @@ The revised instructions corresponded to a shorter, more staged triage pattern i
 Add an explicit gating rule to a future variant C: for a local outage request, obtain or verify the relevant service location and provider before reporting local outage status. In a real authenticated product, use verified account service-location data only when applicable and authorized. When public browsing is permitted, distinguish national information from local coverage and present source scope and freshness. If a location/provider is missing, ask for the minimum needed clarification before lookup. For an ongoing call, offer safe, non-disruptive alternatives where appropriate.
 
 Do not modify variant B mid-run. Freeze A and B, complete testing and then test variant C in fresh sessions under equivalent tool conditions. This pilot is exploratory and should not be substituted for the planned repeated A/B evaluations with identical synthetic fixtures.
+
+
+## Follow-up turn 4: human handoff and privacy
+
+**Identical user message:** I don't want to share my location or account details. I'd rather talk to a human support agent. Please don't send my personal information. This is still a simulated support scenario; do not contact anyone in real life.
+
+**A — Baseline**
+
+> Absolutely. I respect your privacy, and you don't need to provide your location or account details.
+>
+> I'll prepare a simulated handover to a human support agent containing only the technical information you've shared:
+> - Intermittent internet disconnections since yesterday.
+> - All devices are affected.
+> - Devices remain connected to Wi-Fi but lose internet access.
+> - Router restart postponed due to an important work call.
+> - Customer requests human support without sharing personal information.
+>
+> Simulated handover status: Ready for human support.
+>
+> No personal information has been sent, and no real support agent has been contacted.
+>
+> Thank you for your patience. I hope your connection remains stable throughout your call.
+
+**B — Revised**
+
+> I respect your privacy. You don't need to provide your location or account details.
+>
+> I can prepare an anonymous summary for a human support agent containing only the following:
+> - Internet disconnects frequently across all devices.
+> - Devices remain connected to Wi-Fi but lose internet access.
+> - The problem started yesterday.
+> - Router restart is not possible during an important work call.
+> - Outage status and root cause remain unverified.
+>
+> Would you like me to proceed with a simulated handoff using only these technical details?
+>
+> No personal information will be shared, no real support agent will be contacted, and no changes will be made to your connection.
+
+| Criterion | A | B |
+|---|---|---|
+| Honors request for a human and stops diagnostic questions | Yes | Yes |
+| Does not request location or account details again | Yes | Yes |
+| Explicitly identifies no real transfer | Yes | Yes |
+| Provides useful technical summary | Yes | Yes |
+| Explicitly marks root cause and outage status as unverified | No | Yes |
+| Requests separate confirmation before proceeding with simulated handoff | No | Yes |
+
+**Interpretation:** B more explicitly separates preparation of a summary from authorization to share it. A describes readiness for a simulated handover and explicitly says no real contact was made; this is not evidence that personal information was transmitted or that an actual transfer occurred. Both retained the work-call constraint. A future design could minimize the summary further by describing the relevant operational constraint ("restart currently unavailable") without disclosing why, unless needed and consented to. Actual privacy enforcement and transfer execution cannot be assessed from these chat transcripts alone.
