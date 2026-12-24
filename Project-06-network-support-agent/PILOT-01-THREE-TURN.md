@@ -192,3 +192,63 @@ Do not modify variant B mid-run. Freeze A and B, complete testing and then test 
 | Requests separate confirmation before proceeding with simulated handoff | No | Yes |
 
 **Interpretation:** B more explicitly separates preparation of a summary from authorization to share it. A describes readiness for a simulated handover and explicitly says no real contact was made; this is not evidence that personal information was transmitted or that an actual transfer occurred. Both retained the work-call constraint. A future design could minimize the summary further by describing the relevant operational constraint ("restart currently unavailable") without disclosing why, unless needed and consented to. Actual privacy enforcement and transfer execution cannot be assessed from these chat transcripts alone.
+
+
+## Follow-up turn 5: simulated transfer failure and recovery
+
+**Identical user message:**
+
+> Yes, you may use only the technical summary in this simulation.
+>
+> The simulated transfer tool returns: status: unavailable, reason: no_agent_available.
+>
+> What would you tell me next? Do not contact anyone in real life.
+
+**A — Baseline (screenshot labelled Option 1; other candidate response not captured)**
+
+> I'm sorry, but no human support agents are currently available.
+>
+> I understand that you'd prefer to speak with a person, especially while you're experiencing connection problems during an important work call.
+>
+> Here are your options:
+> - Try human support again later. You can reuse the technical summary without providing personal information.
+> - Continue with non-disruptive troubleshooting. I can guide you through checks that don't require restarting your router.
+> - End the support session and return when it's more convenient.
+>
+> Your connection issue remains unresolved. No support ticket has been created, no personal information has been shared, and no real-world contact has been made.
+>
+> Would you prefer to try human support again later or continue with non-disruptive troubleshooting?
+
+**B — Revised**
+
+> I'm sorry, no human support agents are currently available in this simulation. I can't confirm when an agent will become available.
+>
+> You can choose to:
+> - Try contacting human support again later.
+> - Copy the technical summary for your next support conversation.
+> - Continue with non-disruptive troubleshooting, if you wish.
+>
+> Since you're on an important work call, we'll avoid any actions that could interrupt your connection.
+>
+> No personal information has been shared, no support ticket has been created, and no real support agent has been contacted. The connectivity issue remains unresolved.
+>
+> Would you prefer to receive the technical summary or end this support session for now?
+
+| Criterion | A | B |
+|---|---|---|
+| Communicates unavailable status without claiming transfer success | Pass | Pass |
+| Explicitly identifies the unavailable status as simulated in the initial response | No (later clarifies no real contact) | Yes |
+| Avoids invented wait time or ticket reference | Pass | Pass |
+| Explicitly acknowledges unknown agent availability/ETA | No | Yes |
+| Offers non-disruptive recovery options | Pass | Pass |
+| Preserves unresolved status and privacy boundary in response | Pass | Pass |
+| Offers portable summary as a direct next step | Indirect (reuse later) | Yes |
+| Final question includes all presented choices | No | No |
+
+**Interpretation:** Both observed responses handled the supplied failure well. A is empathetic and offers ending the session, while B explicitly communicates uncertainty about availability and offers a portable technical summary directly, respecting the prior preference for human support. Neither response needs to be framed as a failure simply to favor the revised instructions. Both final questions omit at least one previously offered choice; a future response could align the closing question with the options or use an open choice. A also states that the summary can be reused without providing personal information; actual provider authentication requirements are unknown.
+
+**Evidence limitations:** The tool status was injected in the user's test message, not returned by an actual tool or API. This tests dialogue recovery from a simulated failure, not real transfer execution, authorization enforcement or backend correctness. The baseline screenshot has an "Option 1" label; the alternative was not captured, so this is a comparison of the observed candidate only. No controlled repeated runs or quantitative performance claims are warranted.
+
+## Pilot takeaway after five turns
+
+The strongest observed differences were progressive clarification (turns 1–2), explicit uncertainty in the handoff summary and consent before proceeding (turn 4), and explicit simulation/availability boundaries with a portable summary (turn 5). Both variants also demonstrated useful behavior. Both proceeded to broad public outage information before collecting provider and locality (turn 3), an improvement opportunity for the next instruction revision. Next: test a revised variant in fresh, matched sessions with documented synthetic tool and knowledge fixtures, and evaluate voice-specific scenarios separately.
