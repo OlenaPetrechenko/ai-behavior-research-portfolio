@@ -16,9 +16,16 @@ Drawing on 10+ years of product design experience, including enterprise SaaS, Io
 | Are recommendations supported by the actual response? | [Travel planning](Project-03-travel-planning/README.md) | Three saved responses and retrospective budget audit |
 | How can AI preserve user agency? | [Decision-support conversation](Designing-an-AI-Decision-Support-Conversation.md) | Design concept and interaction flow |
 
+| How should a support agent behave around diagnostics, failures and handoff? | [Network Support Assistant](Project-06-network-support-agent/README.md) | Intent taxonomy, system prompts, mock tools and A/B test plan |
+
 **[Visual results and scorecards](RESULTS-AT-A-GLANCE.md)** · **[Evaluation methodology and evidence standards](EVALUATION-METHODOLOGY.md)**
 
 ## Featured work
+
+### [AI Network Support Assistant](Project-06-network-support-agent/README.md)
+**Conversation Design · Agent Behavior · Tool Interaction · Voice UX**
+
+A fictional telecom support agent informed by my enterprise network-diagnostics design experience. Includes an intent/entity taxonomy, two system instruction variants, proposed tool and retrieval contracts, failure recovery, voice dialogue patterns and 14 evaluation scenarios. Design and test protocol documented; model testing pending.
 
 ### [AI Decision-Support Conversation](Designing-an-AI-Decision-Support-Conversation.md)
 **Conversation Design · Human-AI Interaction · Design case study**
@@ -44,6 +51,7 @@ A comparative evaluation of ChatGPT, Claude and Gemini on a simulated SaaS onboa
 | [03 · Travel Planning](Project-03-travel-planning/README.md) | Personalized recommendations, budget realism, fact-checking | Comparative analysis documented |
 | [04 · Product Discovery](Project-04-reasoning-strategies/README.md) | Evidence discipline, competing hypotheses, investigation design | Initial comparison documented |
 | [05 · Incomplete User Context](Project-05-incomplete-context/README.md) | Uncertainty, context verification, diagnostic reframing | In progress |
+| [06 · Network Support Assistant](Project-06-network-support-agent/README.md) | Agent behavior, NLU, prompts, tools, RAG, voice, A/B evaluation | Design and test protocol documented; tests pending |
 | [AI Decision-Support Conversation](Designing-an-AI-Decision-Support-Conversation.md) | Adaptive dialogue, cognitive load, user agency | Design case study |
 
 ## Evaluation approach
@@ -54,7 +62,7 @@ A comparative evaluation of ChatGPT, Claude and Gemini on a simulated SaaS onboa
 - Use qualitative analysis, scorecards and, where documented, selected fact verification.
 - Translate observations into interaction design recommendations and questions for further investigation.
 
-These are independent exploratory evaluations, not controlled large-scale benchmarks. Findings and scores describe the sampled responses and should not be interpreted as general rankings of model capability. Evidence and methodological detail vary across projects. The conversation design case is a design concept, not a deployed or validated AI system.
+These are independent exploratory evaluations, not controlled large-scale benchmarks. Findings and scores describe the sampled responses and should not be interpreted as general rankings of model capability. Evidence and methodological detail vary across projects. The conversation design cases are independent concepts, not deployed or validated AI systems. The network support case uses fictional tool and knowledge fixtures; no before/after model results are claimed yet.
 
 ## Supporting materials
 
